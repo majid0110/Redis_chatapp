@@ -1,0 +1,10 @@
+[project]
+name = "study-board"
+version = "0.1.0"
+description = "Study Group Notice Board powered by Redis Streams"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "redis>=5.0.0",
+    "streamlit>=1.35.0",
+]
